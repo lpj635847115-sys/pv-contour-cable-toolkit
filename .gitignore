@@ -1,0 +1,13 @@
+# Office / CAD temporary files
+~$*.xlsx
+~$*.xls
+~$*.docx
+*.bak
+*.dwl
+*.dwl2
+*.ac$
+*.err
+
+# CAD drawing files (keep project drawings local)
+*.dwg
+*.dxf

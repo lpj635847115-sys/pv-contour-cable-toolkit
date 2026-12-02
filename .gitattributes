@@ -1,0 +1,4 @@
+* text=auto
+*_UTF8版.lsp text working-tree-encoding=UTF-8 eol=crlf
+*导出插件.lsp binary
+*.xlsx binary
